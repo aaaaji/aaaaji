@@ -26,5 +26,6 @@ Berikut daftar tugas praktikum dan Ujian Tengah Semester (UTS) mata kuliah Mobil
 | 11 | 15-10-2026 | 11 | Modul 11 - Manajemen State dengan GetX | [Laporan](https://github.com/aaaaji/Modul-6-Mobile-Programming-Praktikum/blob/main/Modul%2011/laporan/laporan%20praktikum%20modul%2011.pdf) | [Program](https://github.com/aaaaji/Modul-6-Mobile-Programming-Praktikum/tree/main/Modul%2011) |
 | 12 | 25-10-2026 | UTS | Ujian Tengah Semester — GameAtlas (GUI katalog game Flutter, navigasi, dan data JSON lokal) | [Laporan](https://github.com/aaaaji/Teman-Memasak-Flutter/blob/main/laporan/Laporan_UTS_Teman_Memasak.pdf) | [Program](https://github.com/aaaaji/GameAtlas-Flutter) |
 | 13 | 30-10-2026 | 12 | Modul 12 - Implementasi Lokasi pada Flutter | [Laporan](https://github.com/aaaaji/Modul-6-Mobile-Programming-Praktikum/blob/main/Modul_12/lokasi_flutter/Laporan/laporan%20praktikum%20modul%2012.pdf) | [Program](https://github.com/aaaaji/Modul-6-Mobile-Programming-Praktikum/tree/main/Modul_12/lokasi_flutter) |
+| 14 | 6-11-2026 | 13 | Modul 13 -  Operasi CRUD | [Laporan](Modul_13/Laporan/Laporan_13.pdf) | [Program](Modul_13) |
 
 > **Catatan:** Tanggal, nomor pertemuan, dan tautan laporan yang belum tersedia dapat dilengkapi sesuai catatan praktikum kelas F.
