@@ -27,6 +27,6 @@ Berikut daftar tugas praktikum dan Ujian Tengah Semester (UTS) mata kuliah Mobil
 | 12 | 25-10-2026 | UTS | Ujian Tengah Semester — GameAtlas (GUI katalog game Flutter, navigasi, dan data JSON lokal) | [Laporan](https://github.com/aaaaji/Teman-Memasak-Flutter/blob/main/laporan/Laporan_UTS_Teman_Memasak.pdf) | [Program](https://github.com/aaaaji/GameAtlas-Flutter) |
 | 13 | 30-10-2026 | 12 | Modul 12 - Implementasi Lokasi pada Flutter | [Laporan](https://github.com/aaaaji/Modul-6-Mobile-Programming-Praktikum/blob/main/Modul_12/lokasi_flutter/Laporan/laporan%20praktikum%20modul%2012.pdf) | [Program](https://github.com/aaaaji/Modul-6-Mobile-Programming-Praktikum/tree/main/Modul_12/lokasi_flutter) |
 | 14 | 6-11-2026 | 13 | Modul 13 -  Operasi CRUD | [Laporan](https://github.com/aaaaji/Modul-6-Mobile-Programming-Praktikum/blob/858dd49eb211c79ee62bc78dac23959347c72c7f/Modul_13/Laporan/Laporan_13.pdf) | [Program](https://github.com/aaaaji/Modul-6-Mobile-Programming-Praktikum/tree/858dd49eb211c79ee62bc78dac23959347c72c7f/Modul_13) |
-| 115| 18-12-2026 | UAS | Ujian Akhir Semester | [Laporan]() | [Program]() |
+| 115| 18-12-2026 | UAS | Ujian Akhir Semester | [Laporan](https://github.com/aaaaji/UAS-Mobile-Programming-Teman-Memasak/blob/43f4f69e71061718bed59c846b95edfdc5e46184/Laporan/Laporan%20UAS%20Teman%20Memasak_.pdf) | [Program](https://github.com/aaaaji/UAS-Mobile-Programming-Teman-Memasak.git) |
 
 > **Catatan:** Tanggal, nomor pertemuan, dan tautan laporan yang belum tersedia dapat dilengkapi sesuai catatan praktikum kelas F.
